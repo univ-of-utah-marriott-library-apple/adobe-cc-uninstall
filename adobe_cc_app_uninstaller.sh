@@ -2,9 +2,9 @@
 #
 # Adobe 2026 - Application Uninstaller
 #
-# Revised - 2026.08.06
+# Revised - 2026.11.03
 # Adobe Page Revision: 2026.04.15
-# Script Revision: 1.1.2
+# Script Revision: 1.1.3
 #
 # This script will remove all Adobe CC applications or a specific Adobe CC application.
 # It can remove all versions including current or only previous versions of the applications. 
@@ -1238,7 +1238,7 @@ function UNINSTALL_PREMIERE_PRO
 
     ADOBE_CC_APP_NAME="Premiere Pro"
     ADOBE_CC_SAP_CODE="PPRO"
-    ADOBE_CC_CURRENT_BASE_VERSION="26.0.2"
+    ADOBE_CC_CURRENT_BASE_VERSION="26.0"
     ADOBE_CC_PREVIOUS_BASE_VERSIONS=("25.0" "24.0" "23.0" "22.0" "15.0" "14.0" "13.0" "12.0.0" "11.0.0" "10.3.0")
     ADOBE_CC_PLATFORM="osx10-64"
     
